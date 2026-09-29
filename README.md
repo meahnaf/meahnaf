@@ -2,8 +2,6 @@
 - 🔭 I’m interested in Gen-AI & ML, Web Dev & App Dev
 - 🌱 I’m currently learning Web Dev and App Dev
 - 💞️ I’m looking to collaborate on PROJECTS or research papers
-- 📫 How to reach me - @ahnaf.a_-on instagram
-- 😄 Pronouns: he/him
 - 🔭 💬 Ask me about my latest projects
 
 
