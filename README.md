@@ -1,10 +1,10 @@
 # Mohammad Ahnaf Ali
 
-### AI Engineer · Backend Engineer · LLM Systems
+### AI Engineer | Backend Engineer | LLM Systems
 
-I build intelligent software systems that solve practical problems — from LLM-powered applications and Retrieval-Augmented Generation (RAG) pipelines to scalable backend services and AI-driven automation.
+I build intelligent software systems that solve real-world problems, combining applied AI, LLM-powered applications, and scalable backend engineering. My work focuses on developing Retrieval-Augmented Generation (RAG) pipelines, integrating LLMs into backend services, and building AI-driven automation systems.
 
-Currently focused on building reliable AI applications, designing backend architectures, and exploring agentic systems and intelligent tool orchestration.
+Currently exploring agentic AI, LLM evaluation, and reliable AI infrastructure to build production-ready intelligent applications.
 
 📍 Riyadh, Saudi Arabia
 
@@ -14,70 +14,76 @@ Currently focused on building reliable AI applications, designing backend archit
 
 ## About Me
 
-- 🎓 Electronics & Communication Engineering graduate from GRIET, Hyderabad.
-- 🤖 Interested in Applied AI, Generative AI, LLMs, and Agentic Systems.
-- ⚙️ Experienced in building RAG pipelines and AI-powered backend applications.
-- 🧩 Enjoy translating complex problems into practical engineering solutions.
-- 🌱 Currently exploring agentic AI infrastructure, evaluation-driven development, and reliable LLM execution.
+- 🎓 Electronics and Communication Engineering graduate from GRIET, Hyderabad, with a minor in AI and Machine Learning.
+- 🤖 Focused on Applied AI, Generative AI, LLMs, and intelligent automation.
+- ⚙️ Experienced in developing RAG pipelines, AI-powered backend services, and enterprise AI applications.
+- 🧩 Interested in translating complex technical challenges into practical software solutions.
+- 🌱 Continuously exploring agentic systems, AI evaluation, and production-grade AI engineering.
 
 ## Technical Stack
 
-**Languages**
+**Programming Languages**
 
 Python · TypeScript · JavaScript · SQL
 
 **AI & Machine Learning**
 
-LangChain · LLM Integration · RAG · Embeddings · Vector Search · Hybrid Retrieval · AI Automation
+LangChain · LLM Integration · RAG · Embeddings · Vector Search · Hybrid Retrieval · PyTorch · Computer Vision
 
-**Backend & APIs**
+**Backend & API Development**
 
-Node.js · FastAPI · REST APIs · Backend Architecture
+Node.js · FastAPI · REST APIs · Backend Architecture · AI Service Integration
 
 **Databases & Infrastructure**
 
-PostgreSQL · pgvector · Redis · Git · GitHub
+PostgreSQL · pgvector · Redis · Azure · Docker · Git · GitHub
 
-## Selected Work
+## Selected Projects
 
 ### LUCAS — AI Knowledge Assistant
-Building AI-powered knowledge retrieval experiences using LLMs, document processing, vector search, and Retrieval-Augmented Generation.
+
+An AI-powered knowledge retrieval application combining document processing, LLM integration, vector databases, and Retrieval-Augmented Generation to enable intelligent document-based question answering.
 
 ### Slab Sectioning Engine
-Engineering-focused geometry processing involving CAD data, computational geometry, and automated structural sectioning.
 
-### MyEvacuate
-An intelligent emergency evacuation concept focused on route planning, geospatial workflows, and practical safety applications.
+An engineering-focused computational geometry solution for processing CAD data and automating structural sectioning workflows.
 
-*Explore my repositories for implementation details and project updates.*
+### MyEvacuate — Intelligent Emergency Evacuation
 
-## Experience
+An intelligent emergency response concept combining geospatial route planning, satellite-based mapping, and IoT-enabled tracking to support evacuation coordination.
 
-**Wavity — AI Engineer**
+*Explore my GitHub repositories for implementation details and technical documentation.*
+
+## Professional Experience
+
+### Wavity — AI Engineer
 
 - Developed and migrated enterprise AI services using Node.js and TypeScript.
-- Worked on AI-driven anomaly detection and ticket surge detection capabilities.
-- Built and integrated LLM-powered workflows and retrieval systems.
-- Worked with PostgreSQL, pgvector, and Redis in enterprise AI applications.
+- Contributed to AI-driven anomaly detection and ticket surge detection systems.
+- Built LLM-powered workflows and Retrieval-Augmented Generation capabilities.
+- Integrated PostgreSQL, pgvector, and Redis into enterprise AI applications.
+- Worked on hybrid retrieval, semantic search, and AI-driven data analysis.
 
-**Wavity — AI/ML Engineering Intern**
+### Wavity — AI/ML Engineering Intern
 
-- Developed AI-powered enterprise workflows.
-- Implemented Retrieval-Augmented Generation (RAG) workflows using LangChain.
-- Contributed to backend services and AI feature development.
+- Developed AI-powered enterprise application workflows.
+- Implemented Retrieval-Augmented Generation pipelines using LangChain.
+- Contributed to backend development and AI feature integration.
+- Worked with LLMs, embeddings, and vector-based retrieval systems.
 
-## Current Interests
+## Current Technical Interests
 
 - Agentic AI and multi-agent architectures
-- LLM evaluation and reliability
 - Advanced RAG and retrieval optimization
+- LLM evaluation and reliability engineering
 - AI infrastructure and tool orchestration
-- Scalable backend engineering
+- Scalable backend systems
+- Production AI deployment and system design
 
 ---
 
-### Let's Connect
+## Let's Connect
 
-I'm always interested in discussing AI engineering, backend systems, interesting technical problems, and opportunities to build useful software.
+I'm always interested in discussing AI engineering, LLM systems, backend architecture, and opportunities to build practical, impactful software.
 
-[LinkedIn](https://linkedin.com/in/mdahnafali/) · [Email](mailto:ahnafali1345@gmail.com)
+[LinkedIn](https://linkedin.com/in/mdahnafali/) · [GitHub](https://github.com/meahnaf) · [Email](mailto:ahnafali1345@gmail.com)
