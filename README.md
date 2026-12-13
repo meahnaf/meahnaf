@@ -14,11 +14,10 @@ Currently exploring agentic AI, LLM evaluation, and reliable AI infrastructure t
 
 ## About Me
 
-- 🎓 Electronics and Communication Engineering graduate from GRIET, Hyderabad, with a minor in AI and Machine Learning.
-- 🤖 Focused on Applied AI, Generative AI, LLMs, and intelligent automation.
-- ⚙️ Experienced in developing RAG pipelines, AI-powered backend services, and enterprise AI applications.
-- 🧩 Interested in translating complex technical challenges into practical software solutions.
-- 🌱 Continuously exploring agentic systems, AI evaluation, and production-grade AI engineering.
+- Engineering graduate from GRIET, Hyderabad, with a minor in AI and Machine Learning.
+- Focused on Applied AI, Generative AI, LLMs, and intelligent automation.
+- Experienced in developing RAG pipelines, AI-powered backend services, and enterprise AI applications.
+- Working and exploring agentic systems, AI evaluation, and production-grade AI engineering.
 
 ## Technical Stack
 
